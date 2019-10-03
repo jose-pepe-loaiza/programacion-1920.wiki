@@ -1,4 +1,5 @@
 # Conociendo uso del Git
+![san sebastian](https://raw.githubusercontent.com/jose-pepe-loaiza/programacion-1920/master/independencia-de-Loja.jpg)
 ## listado de comandos
 * git clone  (dirección del repositorio).
 * git add .  (agregar comandos).
