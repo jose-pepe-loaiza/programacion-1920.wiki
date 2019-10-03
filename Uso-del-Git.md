@@ -1,1 +1,3 @@
-Welcome to the programacion-1920 wiki!
+# Conociendo uso del Git
+## listado de comandos
+* git clone
